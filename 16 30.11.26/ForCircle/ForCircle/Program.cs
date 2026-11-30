@@ -38,6 +38,13 @@
                 }
                 Console.WriteLine();
             }
+
+            double ümbermõõt = 2 * Math.PI * radius;
+            Console.WriteLine("Ringi ümbermõõt on: " + ümbermõõt + "cm");
+
+            double pindala = Math.PI * (radius * radius);
+            Console.WriteLine("Ringi pindala on: " + pindala + "cm");
+            Console.ReadKey();
         }
     }
 }
